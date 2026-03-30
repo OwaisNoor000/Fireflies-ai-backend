@@ -1,8 +1,8 @@
 {
-  "my-email": "mowaisnoor000@gmail.com",
-  "startup": false,
+  "my-email": "jacques@pontifex.co",
+  "startup": true,
   "live-dashboard": true,
-  "fireflies-api-key": "5039782b-09f7-4a66-9849-36e268c73035",
+  "fireflies-api-key": "",
   "paid-plan": false,
   "requests-used": 0,
   "company-domains": [
