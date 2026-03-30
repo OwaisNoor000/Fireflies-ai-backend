@@ -1,0 +1,126 @@
+[
+  {
+    "fetchedAt": "2026-03-29T23:24:32Z",
+    "response": {
+      "data": {
+        "transcripts": [
+          {
+            "id": "01KMMY2Y01XZQ6F4Z14PRWJYC9",
+            "title": "X Recruiter Meeting",
+            "host_email": null,
+            "duration": 23,
+            "speakers": [
+              {
+                "name": "Jonnathan Koch"
+              },
+              {
+                "name": "Owais Noor"
+              }
+            ],
+            "user": {
+              "user_id": "01KMMY2T6MQT192KWD7HQH68H9"
+            },
+            "meeting_attendance": [
+              {
+                "name": "Jonnathan Koch",
+                "join_time": "2026-03-27T07:30:00.000Z",
+                "leave_time": "2026-03-27T07:55:21.012Z"
+              },
+              {
+                "name": "Owais Noor",
+                "join_time": "2026-03-27T07:30:00.000Z",
+                "leave_time": "2026-03-27T07:55:19.987Z"
+              }
+            ],
+            "meeting_attendees": [
+              {
+                "displayName": "Jonnathan Koch",
+                "email": "jonnathan@talentgenie.co.za",
+                "name": null
+              },
+              {
+                "displayName": null,
+                "email": "mowaisnoor000@gmail.com",
+                "name": null
+              },
+              {
+                "displayName": null,
+                "email": "paulmothapo.personal@gmail.com",
+                "name": null
+              }
+            ],
+            "analytics": {
+              "speakers": [
+                {
+                  "name": "Jonnathan Koch",
+                  "duration": 8.84931666666669,
+                  "questions": 13
+                },
+                {
+                  "name": "Owais Noor",
+                  "duration": 8.505849999999997,
+                  "questions": 13
+                }
+              ]
+            }
+          },
+          {
+            "id": "01KKEHEQM9A5CZ8MRXB38EVGQQ",
+            "title": "Owais Noor and Jose Luis Villalobos Mendiola",
+            "host_email": null,
+            "duration": 19.09000015258789,
+            "speakers": [
+              {
+                "name": "Jose Luis Villalobos Mendiola"
+              },
+              {
+                "name": "Owais Noor"
+              }
+            ],
+            "user": {
+              "user_id": "qzcltp99ry"
+            },
+            "meeting_attendance": [
+              {
+                "name": "Owais Noor",
+                "join_time": "2026-03-12T14:00:00.000Z",
+                "leave_time": "2026-03-12T14:19:00.102Z"
+              },
+              {
+                "name": "Jose Luis Villalobos Mendiola",
+                "join_time": "2026-03-12T14:00:00.000Z",
+                "leave_time": "2026-03-12T14:19:00.991Z"
+              }
+            ],
+            "meeting_attendees": [
+              {
+                "displayName": null,
+                "email": "mowaisnoor000@gmail.com",
+                "name": null
+              },
+              {
+                "displayName": null,
+                "email": "jlvillalobosm@gmail.com",
+                "name": null
+              }
+            ],
+            "analytics": {
+              "speakers": [
+                {
+                  "name": "Jose Luis Villalobos Mendiola",
+                  "duration": 10.030666666666669,
+                  "questions": 8
+                },
+                {
+                  "name": "Owais Noor",
+                  "duration": 5.323533333333345,
+                  "questions": 10
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+]

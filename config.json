@@ -1,8 +1,12 @@
 {
-    "my-email":"mowaisnoor000@gmail.com",
-    "startup":true,
-    "fireflies-api-key":"",
-    "paid-plan":false,
-    "requests-used":0,
-    "company-domains":["pontifex.co","denteel.com"]
+  "my-email": "mowaisnoor000@gmail.com",
+  "startup": false,
+  "live-dashboard": true,
+  "fireflies-api-key": "5039782b-09f7-4a66-9849-36e268c73035",
+  "paid-plan": false,
+  "requests-used": 0,
+  "company-domains": [
+    "pontifex.co",
+    "denteel.com"
+  ]
 }
